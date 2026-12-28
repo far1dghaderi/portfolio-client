@@ -36,7 +36,7 @@ export function WritingPage() {
               className={cn(
                 "rounded-full px-4 py-1.5 text-sm transition-colors",
                 filter === id
-                  ? "bg-on-surface text-surface"
+                  ? "bg-primary text-on-primary"
                   : "text-on-surface-variant hover:text-on-surface bg-white/[0.04] hover:bg-white/[0.08]"
               )}
             >

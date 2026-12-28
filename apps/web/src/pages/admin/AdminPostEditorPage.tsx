@@ -286,7 +286,7 @@ export function AdminPostEditorPage() {
                 type="checkbox"
                 checked={form.published}
                 onChange={(event) => update("published", event.target.checked)}
-                className="h-4 w-4 accent-[#8ed5ff]"
+                className="h-4 w-4 accent-primary"
               />
             </label>
             <label className="flex cursor-pointer items-center justify-between gap-space-sm">
@@ -295,7 +295,7 @@ export function AdminPostEditorPage() {
                 type="checkbox"
                 checked={form.featured}
                 onChange={(event) => update("featured", event.target.checked)}
-                className="h-4 w-4 accent-[#8ed5ff]"
+                className="h-4 w-4 accent-primary"
               />
             </label>
 

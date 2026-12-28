@@ -56,10 +56,6 @@ function FeaturedProject() {
 
   return (
     <Reveal className="relative isolate overflow-hidden rounded-3xl border border-white/[0.06] bg-gradient-to-br from-white/[0.04] to-white/[0.01] p-5 sm:p-8 lg:p-10">
-      <div
-        className="aurora bg-primary-container/60 -top-40 -right-40 -z-10 h-80 w-80"
-        aria-hidden="true"
-      />
       <div className="grid items-center gap-10 lg:grid-cols-[1.25fr_1fr]">
         <div className="flex flex-col gap-4">
           <a
@@ -155,7 +151,7 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
         target="_blank"
         rel="noopener noreferrer"
         onMouseMove={trackSpotlight}
-        className="spotlight group flex h-full flex-col overflow-hidden rounded-3xl border border-white/[0.06] bg-white/[0.02] transition-all duration-500 hover:-translate-y-1.5 hover:border-white/15 hover:shadow-[0_30px_60px_-30px_rgb(56_189_248/0.35)]"
+        className="spotlight group flex h-full flex-col overflow-hidden rounded-3xl border border-white/[0.06] bg-white/[0.02] transition-all duration-500 hover:-translate-y-1.5 hover:border-white/15"
       >
         <div className="relative aspect-[16/10] overflow-hidden border-b border-white/5">
           <img
@@ -164,7 +160,7 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
             loading="lazy"
             className="h-full w-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-105"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#0b0d11]/70 via-transparent to-transparent" />
+          <div className="from-background/70 absolute inset-0 bg-gradient-to-t via-transparent to-transparent" />
           <span className="text-surface absolute top-4 right-4 grid h-9 w-9 translate-y-1 place-items-center rounded-full bg-white/90 opacity-0 transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100">
             <Icon name="north_east" className="text-[16px]" />
           </span>

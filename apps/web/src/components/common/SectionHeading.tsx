@@ -16,10 +16,10 @@ export function SectionHeading({
     <Reveal className="mb-12 flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
       <div className="flex max-w-2xl flex-col gap-4">
         <span className="text-primary inline-flex items-center gap-3 font-mono text-xs font-medium tracking-[0.2em] uppercase">
-          <span className="from-primary h-px w-8 bg-gradient-to-r to-transparent" />
+          <span className="bg-primary h-px w-5" />
           {eyebrow}
         </span>
-        <h2 className="font-display text-on-surface text-balance text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl">
+        <h2 className="font-display text-on-surface text-3xl font-bold tracking-tight text-balance sm:text-4xl lg:text-5xl">
           {title}
         </h2>
         {children ? (

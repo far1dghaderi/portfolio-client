@@ -38,7 +38,7 @@ export function Experience() {
               delay={index * 60}
               className="relative flex gap-5 sm:gap-7"
             >
-              <div className="relative z-10 hidden shrink-0 rounded-xl bg-[#0b0d11] sm:block">
+              <div className="bg-background relative z-10 hidden shrink-0 rounded-xl sm:block">
                 <CompanyLogo experience={job} />
               </div>
               <article

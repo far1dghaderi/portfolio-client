@@ -57,7 +57,7 @@ export function Header() {
 
   return (
     <header className="fixed inset-x-0 top-0 z-50">
-      <div className="scroll-progress from-primary-container via-primary to-secondary h-[2px] bg-gradient-to-r" />
+      <div className="scroll-progress bg-primary h-[2px]" />
       <div className="mx-auto max-w-6xl px-4 pt-3 sm:px-6">
         <div
           className={cn(
@@ -68,7 +68,7 @@ export function Header() {
           )}
         >
           <Link to="/" className="group flex items-center gap-3" aria-label={`${site.name}, home`}>
-            <span className="from-primary-container to-secondary font-display text-surface-container-lowest grid h-9 w-9 place-items-center rounded-xl bg-gradient-to-br text-sm font-bold transition-transform duration-300 group-hover:scale-105 group-hover:rotate-[-6deg]">
+            <span className="border-primary/50 bg-primary/10 font-display text-primary grid h-9 w-9 place-items-center rounded-xl border text-sm font-bold transition-transform duration-300 group-hover:scale-105 group-hover:rotate-[-6deg]">
               FG
             </span>
             <span className="font-display text-on-surface hidden text-[15px] font-semibold tracking-tight sm:block">
@@ -91,7 +91,7 @@ export function Header() {
                 {item.name}
                 <span
                   className={cn(
-                    "from-primary to-secondary absolute inset-x-3 -bottom-0.5 h-px origin-left bg-gradient-to-r transition-transform duration-300",
+                    "bg-primary absolute inset-x-3 -bottom-0.5 h-px origin-left transition-transform duration-300",
                     isActive(item.id) ? "scale-x-100" : "scale-x-0"
                   )}
                 />
@@ -102,7 +102,7 @@ export function Header() {
           <div className="flex items-center gap-2">
             <a
               href={`mailto:${site.email}`}
-              className="bg-on-surface text-surface hidden items-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold transition-all hover:-translate-y-0.5 hover:bg-white hover:shadow-[0_8px_24px_-8px_rgb(142_213_255/0.6)] sm:inline-flex"
+              className="border-primary/40 bg-primary/10 text-primary hover:bg-primary/20 hidden items-center gap-2 rounded-xl border px-4 py-2 font-mono text-sm font-semibold transition-all hover:-translate-y-0.5 sm:inline-flex"
             >
               Let's talk
               <Icon name="north_east" className="text-[14px]" />
@@ -144,7 +144,7 @@ export function Header() {
               ))}
               <a
                 href={`mailto:${site.email}`}
-                className="bg-on-surface text-surface m-2 inline-flex items-center justify-center gap-2 rounded-xl px-4 py-3 text-sm font-semibold"
+                className="border-primary/40 bg-primary/10 text-primary m-2 inline-flex items-center justify-center gap-2 rounded-xl border px-4 py-3 font-mono text-sm font-semibold"
               >
                 Let's talk
                 <Icon name="north_east" className="text-[14px]" />

@@ -64,7 +64,7 @@ function App() {
     <AuthProvider>
       <Router>
         <ScrollToHash />
-        <Suspense fallback={<div className="min-h-screen bg-[#0b0d11]" />}>
+        <Suspense fallback={<div className="bg-background min-h-screen" />}>
           <Routes>
             <Route path="/login" element={<LoginPage />} />
             <Route

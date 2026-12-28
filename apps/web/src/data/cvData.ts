@@ -8,8 +8,7 @@ export const cvProfile: CVProfile = {
   title: "Software Engineer",
   summary:
     "My name is Farid Ghaderi, a software engineer specializing in backend development. I have solid experience with Node.js, Express.js, NestJS, and TypeScript, and I work confidently with both SQL and MongoDB databases. I’m skilled at building efficient RESTful APIs and designing scalable, maintainable backend systems. In addition to backend work, I also develop frontend applications with React, allowing me to handle full-stack projects and seamlessly bridge backend and frontend development. I’m a problem solver, a team player, and a fast learner who’s always eager to improve and take on new challenges.",
-  image:
-    "https://dl.dropboxusercontent.com/scl/fi/l6n7fm7lylqqd7wn1c679/pfp.png?rlkey=w3ccaa0xjuoyob31ee54hysta",
+  image: "/avatar.webp",
   email: "faridghaderi2001@gmail.com",
   location: "London, UK",
 }

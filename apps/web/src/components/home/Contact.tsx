@@ -21,19 +21,10 @@ export function Contact() {
 
   return (
     <section id="contact" className="mx-auto max-w-6xl px-5 py-24 sm:px-8">
-      <Reveal className="from-surface-container to-surface-container-lowest relative isolate overflow-hidden rounded-[2rem] border border-white/[0.08] bg-gradient-to-br px-6 py-14 text-center sm:px-12 sm:py-20">
-        <div
-          className="aurora bg-primary-container/70 -top-24 -left-20 -z-10 h-72 w-72"
-          aria-hidden="true"
-        />
-        <div
-          className="aurora bg-secondary-container/60 -right-16 -bottom-24 -z-10 h-72 w-72 [animation-delay:-8s]"
-          aria-hidden="true"
-        />
-
+      <Reveal className="bg-surface-container-low relative isolate overflow-hidden rounded-3xl border border-white/[0.08] px-6 py-14 text-center sm:px-12 sm:py-20">
         <span className="text-primary font-mono text-xs tracking-[0.2em] uppercase">Contact</span>
         <h2 className="font-display text-on-surface mx-auto mt-4 max-w-3xl text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
-          Have something in mind? <span className="text-gradient">Let's build it.</span>
+          Have something in mind? <span className="text-primary">Let's build it.</span>
         </h2>
         <p className="text-on-surface-variant mx-auto mt-5 max-w-xl text-lg leading-relaxed">
           Freelance product work, a backend that needs a steady pair of hands, or a remote role.
@@ -43,7 +34,7 @@ export function Contact() {
         <div className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
           <a
             href={`mailto:${site.email}`}
-            className="group bg-on-surface text-surface inline-flex items-center gap-2 rounded-xl px-6 py-3.5 text-sm font-semibold transition-all hover:-translate-y-0.5 hover:bg-white hover:shadow-[0_12px_32px_-10px_rgb(142_213_255/0.7)]"
+            className="group bg-primary hover:bg-primary-fixed-dim text-on-primary inline-flex items-center gap-2 rounded-xl px-6 py-3.5 font-mono text-sm font-semibold transition-all hover:-translate-y-0.5"
           >
             <Icon name="mail" className="text-[16px]" />
             {site.email}
@@ -51,7 +42,7 @@ export function Contact() {
           <button
             type="button"
             onClick={copyEmail}
-            className="text-on-surface inline-flex items-center gap-2 rounded-xl border border-white/10 px-5 py-3.5 text-sm transition-all hover:border-white/20 hover:bg-white/5"
+            className="text-on-surface inline-flex items-center gap-2 rounded-xl border border-white/10 px-5 py-3.5 font-mono text-sm transition-all hover:border-white/20 hover:bg-white/5"
             aria-live="polite"
           >
             <Icon

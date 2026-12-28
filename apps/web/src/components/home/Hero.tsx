@@ -14,15 +14,6 @@ const floatingTags = [
 export function Hero() {
   return (
     <section className="relative isolate overflow-hidden pt-32 pb-20 sm:pt-40 lg:pb-28">
-      <div
-        className="aurora bg-primary-container top-10 -left-32 -z-10 h-[420px] w-[420px]"
-        aria-hidden="true"
-      />
-      <div
-        className="aurora bg-secondary-container top-40 -right-24 -z-10 h-[360px] w-[360px] [animation-delay:-6s]"
-        aria-hidden="true"
-      />
-
       <div className="mx-auto grid max-w-6xl items-center gap-16 px-5 sm:px-8 lg:grid-cols-[1.5fr_1fr]">
         <div className="flex flex-col gap-7">
           <div className="enter" style={delay(0)}>
@@ -36,14 +27,14 @@ export function Hero() {
           </div>
 
           <h1
-            className="enter font-display text-on-surface text-balance text-[2.4rem] leading-[1.08] font-bold tracking-tight sm:text-5xl lg:text-[3.4rem] xl:text-[3.75rem]"
+            className="enter font-display text-on-surface text-[2.4rem] leading-[1.08] font-bold tracking-tight text-balance sm:text-5xl lg:text-[3.4rem] xl:text-[3.75rem]"
             style={delay(120)}
           >
             <span className="text-on-surface-variant mb-3 block text-xl font-semibold tracking-normal sm:text-2xl">
               Hi, I'm Farid 👋
             </span>
-            I build <span className="text-gradient">backends that hold up</span>, and the products
-            on top of them.
+            I build <span className="text-primary">backends that hold up</span>, and the products on
+            top of them.
           </h1>
 
           <p
@@ -67,7 +58,7 @@ export function Hero() {
           <div className="enter flex flex-wrap items-center gap-3" style={delay(360)}>
             <Link
               to="/#projects"
-              className="group from-primary-container to-primary text-on-primary inline-flex items-center gap-2 rounded-xl bg-gradient-to-r px-5 py-3 text-sm font-semibold shadow-[0_10px_30px_-10px_rgb(56_189_248/0.7)] transition-all hover:-translate-y-0.5 hover:shadow-[0_14px_40px_-10px_rgb(56_189_248/0.9)]"
+              className="group bg-primary hover:bg-primary-fixed-dim text-on-primary inline-flex items-center gap-2 rounded-xl px-5 py-3 font-mono text-sm font-semibold transition-all hover:-translate-y-0.5"
             >
               See my work
               <Icon
@@ -77,7 +68,7 @@ export function Hero() {
             </Link>
             <Link
               to="/#contact"
-              className="text-on-surface inline-flex items-center gap-2 rounded-xl border border-white/10 bg-white/[0.03] px-5 py-3 text-sm font-semibold transition-all hover:-translate-y-0.5 hover:border-white/20 hover:bg-white/[0.06]"
+              className="text-on-surface inline-flex items-center gap-2 rounded-xl border border-white/10 bg-white/[0.03] px-5 py-3 font-mono text-sm font-semibold transition-all hover:-translate-y-0.5 hover:border-white/20 hover:bg-white/[0.06]"
             >
               Get in touch
             </Link>
@@ -114,17 +105,17 @@ export function Hero() {
           style={delay(300)}
         >
           <div className="float relative mx-auto aspect-[4/5] w-full max-w-[360px]">
-            <div className="from-primary/60 to-secondary/60 absolute -inset-px rounded-[2rem] bg-gradient-to-br via-transparent" />
-            <div className="bg-surface-container-lowest absolute inset-0 rounded-[2rem]" />
+            <div className="bg-primary/40 absolute -inset-px rounded-xl" />
+            <div className="bg-surface-container-lowest absolute inset-0 rounded-xl" />
             <img
               src={site.avatar}
               alt={`Portrait of ${site.name}`}
-              className="absolute inset-[6px] h-[calc(100%-12px)] w-[calc(100%-12px)] rounded-[1.7rem] object-cover"
+              className="absolute inset-[6px] h-[calc(100%-12px)] w-[calc(100%-12px)] rounded-md object-cover"
               width={360}
               height={450}
               fetchPriority="high"
             />
-            <div className="absolute inset-x-[6px] bottom-[6px] rounded-b-[1.7rem] bg-gradient-to-t from-black/80 via-black/30 to-transparent p-5 pt-16">
+            <div className="absolute inset-x-[6px] bottom-[6px] rounded-b-md bg-gradient-to-t from-black/80 via-black/30 to-transparent p-5 pt-16">
               <p className="font-display text-lg font-semibold text-white">{site.name}</p>
               <p className="flex items-center gap-1.5 text-sm text-white/70">
                 <Icon name="globe" className="text-[14px]" />

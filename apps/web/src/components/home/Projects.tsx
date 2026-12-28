@@ -67,7 +67,7 @@ function FeaturedProject() {
             target="_blank"
             rel="noopener noreferrer"
             className="group block"
-            aria-label={`Visit ${project.title}`}
+            aria-label={`Read the case study: ${project.title}`}
           >
             <div className="transition-transform duration-500 group-hover:-translate-y-1">
               <BrowserFrame
@@ -135,7 +135,7 @@ function FeaturedProject() {
             rel="noopener noreferrer"
             className="group bg-on-surface text-surface mt-2 inline-flex w-fit items-center gap-2 rounded-xl px-5 py-3 text-sm font-semibold transition-all hover:-translate-y-0.5 hover:bg-white"
           >
-            Visit the live site
+            Read the case study
             <Icon
               name="north_east"
               className="text-[14px] transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
@@ -209,8 +209,8 @@ export function Projects() {
           </a>
         }
       >
-        Live products my studio, Rapido Team, designed, built and runs in production, from data
-        model to deployment.
+        Products and systems my studio, Rapido Team, designed and built, from data model to
+        deployment.
       </SectionHeading>
 
       <FeaturedProject />

@@ -14,52 +14,47 @@ export interface Project {
   highlights?: string[]
 }
 
-// Client work delivered through Rapido Team (rapidoteam.com/portfolio).
+// Mirrors the case studies on rapidoteam.com/portfolio.
 export const featuredProject: Project = {
-  id: "barca-fans",
-  title: "Barça Fans Armenia",
-  category: "E-commerce & community",
+  id: "multi-messenger-inbox",
+  title: "One private inbox for six messaging apps",
+  category: "Customer messaging",
   description:
-    "A bilingual (English/Armenian) store and community hub for FC Barcelona supporters in Armenia. Every product, option and price lives in the database: shirts take a name, number and sleeve badges with a live preview, boots take a size, posters a frame. Shoppers search and filter the catalogue, manage orders and addresses, review only what they've actually received, and react to and comment on blog stories.",
-  stack: ["Next.js", "NestJS", "PostgreSQL", "next-intl", "Docker", "Caddy"],
-  url: "https://barcafans.store",
+    "A business was answering customers across Bale, Telegram, WhatsApp, Eitaa, Rubika and a website chat. We built one private, Persian, right-to-left dashboard that collects every conversation and lets a single administrator reply from it. The client's name is withheld, and the screenshots use invented sample data.",
+  stack: ["Next.js", "NestJS", "PostgreSQL", "Prisma", "Redis", "BullMQ", "Python", "Docker"],
+  url: "https://rapidoteam.com/portfolio/multi-messenger-inbox",
   highlights: [
-    "Carts are re-priced on the server, so the client never decides a price",
-    "Per-product customisation with a live jersey preview",
-    "Verified-buyer reviews, member dashboard, blog with likes and comments",
+    "A direct connector per messenger, all writing to one shared model",
+    "No duplicate messages, and connection gaps are shown instead of hidden",
+    "Private network, passkey sign-in and encrypted message content",
   ],
   shots: [
-    { src: "/projects/barca-fans/home.webp", label: "Animated landing" },
-    { src: "/projects/barca-fans/store.webp", label: "Search & filters" },
-    { src: "/projects/barca-fans/product.webp", label: "Customisable products" },
-    { src: "/projects/barca-fans/blog.webp", label: "Stories & community" },
+    { src: "/projects/multi-messenger-inbox/reply.webp", label: "Reply" },
+    { src: "/projects/multi-messenger-inbox/inbox.webp", label: "Inbox" },
+    { src: "/projects/multi-messenger-inbox/unanswered.webp", label: "Unanswered queue" },
+    { src: "/projects/multi-messenger-inbox/reports.webp", label: "Reports" },
   ],
 }
 
 export const projects: Project[] = [
   {
-    id: "shiraz-wine",
-    title: "Shiraz Estate Wine House",
-    category: "Luxury e-commerce",
+    id: "proogress",
+    title: "Proogress",
+    category: "Accountability app",
     description:
-      "A wine-house storefront built around editorial storytelling: a filterable cellar of rare vintages, members-only accounts and allocation waitlists, tuned to feel fast and polished on every screen.",
-    stack: ["Next.js", "NestJS", "MongoDB", "Docker", "Caddy"],
-    url: "https://shirazwine.shop",
-    shots: [
-      { src: "/projects/shiraz-wine/home.webp", label: "Home" },
-      { src: "/projects/shiraz-wine/cellar.webp", label: "Cellar" },
-      { src: "/projects/shiraz-wine/collection.webp", label: "Collection" },
-      { src: "/projects/shiraz-wine/signin.webp", label: "Members" },
-    ],
+      "A Persian-first accountability app: make a promise, set a deadline and put a small penalty on it. Miss it and the penalty is recorded, with part of it going to charity. We designed and built the whole product: web app, API, Telegram bot and payments.",
+    stack: ["React", "NestJS", "PostgreSQL", "Drizzle ORM", "grammY", "Docker"],
+    url: "https://rapidoteam.com/portfolio/proogress",
+    shots: [{ src: "/projects/proogress/home.webp", label: "Landing page" }],
   },
   {
-    id: "safe-identity",
-    title: "Safe Identity",
-    category: "Privacy & security",
+    id: "cloud-agnostic-scheduler",
+    title: "Cloud-agnostic job scheduler",
+    category: "Backend infrastructure",
     description:
-      "A self-hosted privacy check that X-rays your connection in seconds. It catches WebRTC, IPv6 and DNS leaks with its own purpose-built nameserver, checks your IP against several threat-intelligence providers, and spots timezone or language mismatches that give away your real location, then sums it all up in one clear verdict. Your data never leaves the server.",
-    stack: ["React", "Hono", "Go", "Docker", "Caddy"],
-    url: "https://safe-identity.rapidoteam.com",
-    shots: [{ src: "/projects/safe-identity/home.webp", label: "Privacy report" }],
+      "A B2B startup's scheduled jobs were tied to GCP just as it moved to AWS. We replaced them with a self-hosted BullMQ scheduler that runs on any cloud, with idempotent jobs, retries with backoff, a dead-letter queue and failure alerts.",
+    stack: ["BullMQ", "Redis", "Node.js", "AWS"],
+    url: "https://rapidoteam.com/portfolio/cloud-agnostic-scheduler",
+    shots: [{ src: "/projects/cloud-agnostic-scheduler/cover.webp", label: "Cover" }],
   },
 ]

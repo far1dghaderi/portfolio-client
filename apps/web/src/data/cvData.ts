@@ -22,7 +22,7 @@ export const experiences: Experience[] = [
     description:
       "Founded a small engineering studio that designs, builds and ships web products, backends and infrastructure for startups and businesses. I lead scoping, architecture and delivery, and still write a good share of the code.",
     highlights: [
-      "Shipped Barça Fans Armenia, Shiraz Estate Wine House and Safe Identity",
+      "Shipped a six-channel messaging inbox, the Proogress app and a cloud-agnostic job scheduler",
       "Grew from a one-person studio into a small team in 2025",
       "Built an AI-assisted delivery workflow to ship faster without cutting corners",
     ],

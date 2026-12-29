@@ -30,10 +30,3 @@ export const projects: Project[] = [
     image: "/projects/cloud-agnostic-scheduler/cover.webp",
   },
 ]
-
-export const inboxShots = [
-  { src: "/projects/multi-messenger-inbox/reply.webp", label: "Reply" },
-  { src: "/projects/multi-messenger-inbox/inbox.webp", label: "Inbox" },
-  { src: "/projects/multi-messenger-inbox/unanswered.webp", label: "Unanswered queue" },
-  { src: "/projects/multi-messenger-inbox/reports.webp", label: "Reports" },
-]

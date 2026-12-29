@@ -3,7 +3,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 5rem;
+  scroll-padding-top: 1.5rem;
   background-color: #121417;
 }
 
@@ -41,7 +41,7 @@ body {
   transform: none;
 }
 
-/* Hero entrance */
+/* Page entrance */
 .enter {
   opacity: 0;
   animation: enter 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
@@ -58,60 +58,6 @@ body {
     opacity: 1;
     transform: none;
     filter: blur(0);
-  }
-}
-
-.float {
-  animation: float 6s ease-in-out infinite;
-}
-
-@keyframes float {
-  50% {
-    transform: translateY(-10px);
-  }
-}
-
-/* Cursor-following glow on cards (see lib/spotlight.ts) */
-.spotlight {
-  position: relative;
-  isolation: isolate;
-}
-
-.spotlight::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border-radius: inherit;
-  background: radial-gradient(
-    420px circle at var(--x, 50%) var(--y, 50%),
-    rgb(208 168 92 / 0.09),
-    transparent 45%
-  );
-  opacity: 0;
-  transition: opacity 0.3s;
-  z-index: -1;
-  pointer-events: none;
-}
-
-.spotlight:hover::before {
-  opacity: 1;
-}
-
-.marquee {
-  mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
-}
-
-.marquee-track {
-  animation: marquee 40s linear infinite;
-}
-
-.marquee:hover .marquee-track {
-  animation-play-state: paused;
-}
-
-@keyframes marquee {
-  to {
-    transform: translateX(-50%);
   }
 }
 

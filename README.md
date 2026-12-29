@@ -1,7 +1,7 @@
 # Farid Ghaderi · Portfolio
 
-Source for [far1d.rapidoteam.com](https://far1d.rapidoteam.com): a single-page portfolio (about, projects,
-experience, stack, contact) plus an optional CMS-backed writing section.
+Source for [far1d.rapidoteam.com](https://far1d.rapidoteam.com): a one-page portfolio (a pinned
+profile card beside projects, experience, stack and contact cards) plus an optional CMS-backed writing section.
 
 ## Tech Stack
 

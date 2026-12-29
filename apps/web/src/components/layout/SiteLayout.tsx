@@ -1,8 +1,11 @@
 import type { ReactNode } from "react"
+import { useLocation } from "react-router-dom"
 import { Header } from "@/components/layout/Header"
 import { Footer } from "@/components/layout/Footer"
 
 export function SiteLayout({ children }: { children: ReactNode }) {
+  const { pathname } = useLocation()
+
   return (
     <div className="font-body text-on-surface bg-background relative min-h-screen overflow-x-clip antialiased">
       <a
@@ -11,7 +14,7 @@ export function SiteLayout({ children }: { children: ReactNode }) {
       >
         Skip to content
       </a>
-      <Header />
+      {pathname === "/" ? null : <Header />}
       <main id="main" className="relative">
         {children}
       </main>

@@ -4,7 +4,7 @@ import { toWritingPost } from "@/lib/posts"
 import type { WritingPost } from "@/data/writing"
 import type { Post } from "@/types/blog"
 
-// One request per page load, shared by the header, home section and writing page.
+// One request per page load, shared by the home section and writing page.
 let request: Promise<WritingPost[]> | undefined
 
 function loadPosts() {

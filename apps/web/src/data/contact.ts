@@ -53,10 +53,3 @@ export const contactLinks: ContactLink[] = [
     url: "https://www.goodreads.com/far1dghaderi",
   },
 ]
-
-export function displayUrl(url: string) {
-  return url
-    .replace(/^mailto:/, "")
-    .replace(/^https?:\/\//, "")
-    .replace(/\/$/, "")
-}

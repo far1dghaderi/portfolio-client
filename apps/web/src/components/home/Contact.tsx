@@ -1,7 +1,5 @@
 import { useState } from "react"
 import { Icon } from "@/components/common/Icon"
-import { Reveal } from "@/components/common/Reveal"
-import { contactLinks, displayUrl } from "@/data/contact"
 import { site } from "@/data/site"
 
 export function Contact() {
@@ -17,71 +15,37 @@ export function Contact() {
     }
   }
 
-  const socials = contactLinks.filter((link) => link.id !== "email")
-
   return (
-    <section id="contact" className="mx-auto max-w-6xl px-5 py-24 sm:px-8">
-      <Reveal className="bg-surface-container-low relative isolate overflow-hidden rounded-3xl border border-white/[0.08] px-6 py-14 text-center sm:px-12 sm:py-20">
-        <span className="text-primary font-mono text-xs tracking-[0.2em] uppercase">Contact</span>
-        <h2 className="font-display text-on-surface mx-auto mt-4 max-w-3xl text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
-          Have something in mind? <span className="text-primary">Let's build it.</span>
+    <section id="contact" aria-labelledby="contact-title" className="flex flex-col gap-3">
+      <div className="px-1">
+        <h2 id="contact-title" className="font-display text-on-surface text-lg font-bold">
+          Contact
         </h2>
-        <p className="text-on-surface-variant mx-auto mt-5 max-w-xl text-lg leading-relaxed">
-          Freelance product work, a backend that needs a steady pair of hands, or a remote role.
-          Tell me what you're working on.
-        </p>
-
-        <div className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
-          <a
-            href={`mailto:${site.email}`}
-            className="group bg-primary hover:bg-primary-fixed-dim text-on-primary inline-flex items-center gap-2 rounded-xl px-6 py-3.5 font-mono text-sm font-semibold transition-all hover:-translate-y-0.5"
-          >
-            <Icon name="mail" className="text-[16px]" />
-            {site.email}
-          </a>
-          <button
-            type="button"
-            onClick={copyEmail}
-            className="text-on-surface inline-flex items-center gap-2 rounded-xl border border-white/10 px-5 py-3.5 font-mono text-sm transition-all hover:border-white/20 hover:bg-white/5"
-            aria-live="polite"
-          >
-            <Icon
-              name={copied ? "check" : "content_copy"}
-              className={copied ? "text-secondary text-[16px]" : "text-[16px]"}
-            />
-            {copied ? "Copied!" : "Copy email"}
-          </button>
-        </div>
-
-        <ul className="mx-auto mt-12 flex max-w-2xl flex-wrap justify-center gap-3">
-          {socials.map(({ id, name, url, icon: SocialIcon }) => (
-            <li key={id}>
-              <a
-                href={url}
-                target="_blank"
-                rel="noopener noreferrer"
-                title={displayUrl(url)}
-                className="text-on-surface-variant hover:text-on-surface inline-flex items-center gap-2 rounded-full border border-white/[0.08] bg-white/[0.03] px-4 py-2 text-sm transition-all hover:-translate-y-0.5 hover:border-white/20"
-              >
-                <SocialIcon aria-hidden="true" className="text-base" />
-                {name}
-              </a>
-            </li>
-          ))}
-        </ul>
-
-        <p className="text-outline mt-10 flex flex-col items-center justify-center gap-2 text-sm sm:flex-row sm:gap-4">
-          <span className="inline-flex items-center gap-1.5">
-            <Icon name="globe" className="text-[14px]" />
-            {site.timezone}
-          </span>
-          <span className="hidden sm:inline">·</span>
-          <span className="inline-flex items-center gap-1.5">
-            <Icon name="schedule" className="text-[14px]" />
-            {site.responseTime}
-          </span>
-        </p>
-      </Reveal>
+        <p className="text-on-surface-variant text-sm">{site.responseTime}.</p>
+      </div>
+      <div className="bg-surface-container-lowest flex items-center rounded-[20px] border border-white/10 py-1.5 pr-1.5 pl-4 sm:pl-5">
+        <a
+          href={`mailto:${site.email}`}
+          className="text-on-surface hover:text-primary flex min-w-0 flex-1 items-center gap-3 py-2.5 text-[15px] font-semibold transition-colors"
+        >
+          <Icon name="mail" className="text-outline text-[18px]" />
+          <span className="truncate">{site.email}</span>
+        </a>
+        <button
+          type="button"
+          onClick={copyEmail}
+          aria-label="Copy email address"
+          className="text-on-surface-variant hover:text-on-surface grid h-11 w-11 shrink-0 place-items-center rounded-full transition-colors hover:bg-white/[0.08]"
+        >
+          <Icon
+            name={copied ? "check" : "content_copy"}
+            className={copied ? "text-primary text-[17px]" : "text-[17px]"}
+          />
+        </button>
+        <span role="status" className="sr-only">
+          {copied ? "Email address copied" : ""}
+        </span>
+      </div>
     </section>
   )
 }
